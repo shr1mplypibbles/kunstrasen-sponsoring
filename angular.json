@@ -17,6 +17,7 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
+            "baseHref": "https://shr1mplypibbles.github.io/kunstrasen-sponsoring/",
             "outputPath": "dist/kunstrasen-sponsoring",
             "index": "src/index.html",
             "browser": "src/main.ts",
